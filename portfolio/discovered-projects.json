@@ -2,7 +2,7 @@
   "$schema": "../schemas/discovered-projects.schema.json",
   "version": "1.0.0",
   "username": "afadlih",
-  "changed_at": "2026-12-10",
+  "changed_at": "2026-12-12",
   "policy": {
     "auto_publish": false,
     "public_recency_days": 180,
@@ -17,8 +17,8 @@
       "repository": "afadlih/research-operating-system",
       "url": "https://github.com/afadlih/research-operating-system",
       "description": "A modular framework for using AI as a disciplined research collaborator — not an answer generator.",
-      "pushed_at": "2026-12-09",
-      "language": null,
+      "pushed_at": "2026-12-12",
+      "language": "Python",
       "status": "pending_review",
       "reason": "Recent public repository is not yet in the approved activity allowlist."
     }
